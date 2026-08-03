@@ -1,0 +1,341 @@
+# =============================================================================
+# Dependencies
+# =============================================================================
+
+# Installed Node.js dependencies are restored from package.json and the package
+# manager's lock file. They should not be committed.
+node_modules/
+
+# pnpm may create a local package store inside the repository.
+.pnpm-store/
+
+# Yarn Plug'n'Play generates dependency maps instead of node_modules.
+.pnp
+.pnp.js
+.pnp.cjs
+
+# Yarn Berry stores installation state and downloaded packages here.
+# These exceptions preserve files commonly shared by Yarn Berry projects.
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+
+# =============================================================================
+# Package-manager lock files
+# =============================================================================
+
+# Lock files should normally be committed because they ensure reproducible
+# dependency installations.
+#
+# Do not ignore:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lock
+# bun.lockb
+
+
+# =============================================================================
+# Vite build output
+# =============================================================================
+
+# Vite generates the production application bundle in this directory.
+# It can be recreated by running the production build command.
+dist/
+
+# Vite stores optimized dependency and transformation caches here.
+node_modules/.vite/
+
+# Some Vite configurations generate a repository-level cache directory.
+.vite/
+
+# Vite may generate timestamped temporary configuration files while loading
+# JavaScript or TypeScript configuration.
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+
+# =============================================================================
+# TypeScript
+# =============================================================================
+
+# TypeScript generates incremental compilation metadata in these files.
+# They contain local build-cache state and can be recreated.
+*.tsbuildinfo
+
+
+# =============================================================================
+# Environment variables and secrets
+# =============================================================================
+
+# Environment files often contain API keys, service URLs, credentials,
+# deployment settings, or machine-specific configuration.
+.env
+.env.local
+.env.*.local
+
+# Environment-specific files may also contain sensitive values.
+.env.development
+.env.test
+.env.production
+.env.staging
+
+# Keep example environment files in Git so developers know which variables
+# need to be configured.
+!.env.example
+!.env.sample
+!.env.template
+
+
+# =============================================================================
+# Testing and coverage
+# =============================================================================
+
+# Vitest, Jest, and other test runners generate coverage reports here.
+coverage/
+
+# Jest may store transformed modules and test metadata in this cache.
+.jest-cache/
+
+# Vitest may store local test cache data here.
+node_modules/.vitest/
+
+# Playwright generates test artifacts, traces, screenshots, and HTML reports.
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Cypress generates screenshots and videos during test runs.
+cypress/screenshots/
+cypress/videos/
+
+# Cypress may store local execution cache data here.
+.cypress-cache/
+
+# Storybook generates its static production site in this directory.
+storybook-static/
+
+# NYC and Istanbul store intermediate coverage data here.
+.nyc_output/
+
+# LCOV reports are generated from test coverage runs.
+*.lcov
+
+
+# =============================================================================
+# Linting and formatting caches
+# =============================================================================
+
+# ESLint stores cached linting results when caching is enabled.
+.eslintcache
+
+# Stylelint stores cached stylesheet linting results here.
+.stylelintcache
+
+# Some Prettier integrations generate local cache data here.
+.prettier-cache
+
+# Biome may generate local linting and formatting cache data here.
+.biome-cache/
+
+
+# =============================================================================
+# Logs
+# =============================================================================
+
+# Runtime and development-server logs are generated locally and may contain
+# machine-specific paths or debugging information.
+logs/
+*.log
+
+# npm diagnostic logs.
+npm-debug.log*
+npm-error.log*
+
+# Yarn diagnostic logs.
+yarn-debug.log*
+yarn-error.log*
+
+# pnpm diagnostic logs.
+pnpm-debug.log*
+
+# Bun diagnostic logs.
+bun-debug.log*
+
+# Node.js may generate diagnostic reports after runtime failures.
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+
+# =============================================================================
+# Runtime and profiling files
+# =============================================================================
+
+# Process ID files describe processes running on the local machine.
+*.pid
+*.pid.lock
+pids/
+
+# Node.js REPL history is specific to the current developer.
+.node_repl_history
+
+# Node.js profiling files are generated during local performance analysis.
+*.cpuprofile
+*.heapprofile
+
+
+# =============================================================================
+# Local certificates and private keys
+# =============================================================================
+
+# Private keys and certificate bundles may contain sensitive credentials.
+*.key
+*.pem
+*.p12
+*.pfx
+
+
+# =============================================================================
+# Local application data
+# =============================================================================
+
+# Local database files contain development or test data.
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-journal
+
+# Local upload and storage directories may contain generated or user-provided
+# content. Remove these rules when these directories contain test fixtures.
+uploads/
+storage/
+
+
+# =============================================================================
+# Operating-system files
+# =============================================================================
+
+# macOS generates Finder metadata inside directories.
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS may generate resource-fork files.
+._*
+
+# macOS stores custom folder icons in this file.
+Icon?
+
+# macOS creates local indexing and trash metadata.
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Windows generates Explorer metadata and thumbnail caches.
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+
+# Windows may generate crash dump files.
+*.stackdump
+
+# Windows creates Recycle Bin metadata on mounted drives.
+$RECYCLE.BIN/
+
+
+# =============================================================================
+# Editor temporary files
+# =============================================================================
+
+# Text editors may generate swap, backup, recovery, and temporary files.
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# Vim may store swap or recovery files in this directory.
+.vim/
+
+# Emacs generates auto-save and lock files.
+\#*\#
+.\#*
+
+# Sublime Text stores local workspace state in these files.
+*.sublime-workspace
+
+
+# =============================================================================
+# Visual Studio Code
+# =============================================================================
+
+# Ignore machine-specific VS Code workspace data while preserving shared
+# project settings that may be useful to the whole team.
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Local History extensions store automatic file snapshots here.
+.history/
+
+
+# =============================================================================
+# JetBrains WebStorm
+# =============================================================================
+
+# WebStorm stores project indexes, workspace state, open files, local run
+# configurations, database connections, deployment settings, and
+# machine-specific paths inside this directory.
+.idea/
+
+# JetBrains IDEs may generate module descriptor files containing IDE-specific
+# project metadata.
+*.iml
+
+# IntelliJ workspace files contain local editor and workspace state.
+*.iws
+
+# Older IntelliJ project formats use this IDE-specific project file.
+*.ipr
+
+# WebStorm's HTTP Client may store private environment values such as API URLs,
+# credentials, and authentication tokens.
+http-client.private.env.json
+
+# WebStorm may generate HTTP request cookies and response data here.
+.idea/httpRequests/
+
+# JetBrains database tools may store local connection configuration and query
+# console state here.
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+
+# WebStorm stores local shelved changes and patch information here.
+.idea/shelf/
+
+# Deployment configuration may contain server paths, account names, or
+# machine-specific connection information.
+.idea/deployment.xml
+.idea/webServers.xml
+
+
+# =============================================================================
+# Local notes and scratch files
+# =============================================================================
+
+# Local scratch files should not be committed unless they are intentionally
+# maintained as project documentation.
+scratch/
+notes.local.*
+*.local.md
